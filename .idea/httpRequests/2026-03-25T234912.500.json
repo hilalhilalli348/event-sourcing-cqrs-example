@@ -1,0 +1,6 @@
+{
+  "timestamp": "2026-03-25T19:49:12.896+00:00",
+  "status": 500,
+  "error": "Internal Server Error",
+  "path": "/accounts/782af302-8f60-4460-9f4f-fae7e6ebb9e8/deposit"
+}

@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: query-service
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/inventory_db
+    username: user
+    password: password
+    driver-class-name: org.postgresql.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+
+axon:
+  serializer:
+    general: jackson
+    events: jackson
+    messages: jackson
+  axonserver:
+    servers: localhost:8124
+
+server:
+  port: 8079

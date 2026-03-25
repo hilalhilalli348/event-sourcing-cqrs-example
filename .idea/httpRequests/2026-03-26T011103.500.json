@@ -1,0 +1,6 @@
+{
+  "timestamp": "2026-03-25T21:11:03.931+00:00",
+  "status": 500,
+  "error": "Internal Server Error",
+  "path": "/accounts/019d26d3-2338-7ffe-a852-7e333a1bb689/balance"
+}

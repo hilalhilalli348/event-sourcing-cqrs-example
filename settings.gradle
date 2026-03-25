@@ -1,0 +1,5 @@
+rootProject.name = 'event-sourcing-cqrs-example'
+
+include 'common'
+include 'command-service'
+include 'query-service'

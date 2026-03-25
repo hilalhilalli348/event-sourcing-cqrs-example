@@ -1,0 +1,428 @@
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 28
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance": 10
+}
+
+
+<> 2026-03-26T174753.201.json
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 26
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance": 10
+}
+
+<> 2026-03-26T174616.201.json
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 26
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance": 10
+}
+
+<> 2026-03-26T174250.201.json
+
+###
+
+POST http://localhost:8080/accounts
+Content-Length: 0
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-26T174213.400.json
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 11
+}
+
+<> 2026-03-26T013834.500.json
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 11
+}
+
+<> 2026-03-26T013447.500.json
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 11
+}
+
+<> 2026-03-26T013412.200.json
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 11
+}
+
+<> 2026-03-26T012508.200.json
+
+###
+
+GET http://localhost:8079/accounts/019d26db-ee9c-70cc-843b-ffd5154a93c1/balance
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-26T011959.200.json
+
+###
+
+PUT http://localhost:8080/accounts/019d26db-ee9c-70cc-843b-ffd5154a93c1/deposit
+Content-Type: application/json
+Content-Length: 18
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "amount": 11
+}
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 11
+}
+
+<> 2026-03-26T011721.200.json
+
+###
+
+GET http://localhost:8079/accounts/019d26d3-2338-7ffe-a852-7e333a1bb689/balance
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+<> 2026-03-26T011103.500.json
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 11
+}
+
+<> 2026-03-26T010745.200.json
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 10
+}
+
+<> 2026-03-26T010642.200.json
+
+###
+
+PUT http://localhost:8080/accounts/3b61d670-9536-4a3d-a2f8-780374a4b3d1/deposit
+Content-Type: application/json
+Content-Length: 18
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "amount": 20
+}
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 10
+}
+
+<> 2026-03-25T235607.200.txt
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 10
+}
+
+<> 2026-03-25T235517.200.txt
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 10
+}
+
+<> 2026-03-25T235230.200.txt
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 10
+}
+
+<> 2026-03-25T235046.200.txt
+
+###
+
+PUT http://localhost:8080/accounts/418285aa-f218-4ae1-8c54-b06dd5187cb2/deposit
+Content-Type: application/json
+Content-Length: 18
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "amount": 20
+}
+
+###
+
+PUT http://localhost:8080/accounts/782af302-8f60-4460-9f4f-fae7e6ebb9e8/deposit
+Content-Type: application/json
+Content-Length: 18
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "amount": 20
+}
+
+<> 2026-03-25T234912.500.json
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 10
+}
+
+<> 2026-03-25T234851.200.txt
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 10
+}
+
+<> 2026-03-25T234417.200.txt
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 10
+}
+
+<> 2026-03-25T234309.200.txt
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 10
+}
+
+<> 2026-03-25T234128.200.txt
+
+###
+
+PUT http://localhost:8080/accounts/df4cb4e1-bed0-49ee-8df6-5066986e6671/deposit
+Content-Type: application/json
+Content-Length: 18
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "amount": 20
+}
+
+<> 2026-03-25T233247.503.json
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 10
+}
+
+<> 2026-03-25T232850.200.txt
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 10
+}
+
+<> 2026-03-25T232544.400.json
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 27
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 10
+}
+
+<> 2026-03-25T232453.400.json
+
+###
+
+POST http://localhost:8080/accounts
+Content-Type: application/json
+Content-Length: 29
+Connection: Keep-Alive
+User-Agent: Apache-HttpClient/4.5.14 (Java/17.0.10)
+Accept-Encoding: br,deflate,gzip,x-gzip
+
+{
+  "initialBalance" : 10.2
+}
+
+<> 2026-03-25T232438.400.json
+
+###
+

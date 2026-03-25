@@ -1,0 +1,6 @@
+{
+  "timestamp": "2026-03-25T21:38:34.063+00:00",
+  "status": 500,
+  "error": "Internal Server Error",
+  "path": "/accounts"
+}

@@ -1,0 +1,40 @@
+services:
+  axonserver:
+    image: axoniq/axonserver:2024.1.1
+    container_name: axonserver
+    ports:
+      - "8024:8024"
+      - "8124:8124"
+    environment:
+      - AXONSERVER_HOSTNAME=localhost
+      - AXONSERVER_HTTP_PORT=8024
+      - AXONSERVER_GRPC_PORT=8124
+    volumes:
+      - axonserver_data:/data
+      - axonserver_events:/eventdata
+    networks:
+      - app-net
+
+  postgres:
+    image: postgres:16
+    container_name: postgres
+    ports:
+      - "5432:5432"
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: inventory_db
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    networks:
+      - app-net
+
+volumes:
+  kafka_data:
+  axonserver_data:
+  axonserver_events:
+  postgres_data:
+
+networks:
+  app-net:
+    driver: bridge
